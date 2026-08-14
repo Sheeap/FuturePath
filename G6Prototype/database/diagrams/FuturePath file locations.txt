@@ -1,0 +1,136 @@
+FuturePath/
+│
+├── 📁 public/                          ← Web-accessible files (browser)
+│   ├── index.php                       ← Landing page (rename from landing.php)
+│   ├── login.php
+│   ├── register.php
+│   ├── logout.php
+│   ├── config.php                      ← DB connection
+│   │
+│   ├── 📁 admin/                       ← Admin panel pages
+│   │   ├── dashboard.php
+│   │   ├── students.php
+│   │   ├── assessments.php
+│   │   ├── recommendations.php
+│   │   ├── reports.php
+│   │   ├── ai_logs.php
+│   │   └── settings.php
+│   │
+│   ├── 📁 student/                     ← Student panel pages
+│   │   ├── dashboard.php
+│   │   ├── profile.php
+│   │   ├── ai_assessment.php
+│   │   ├── recommendation_results.php
+│   │   ├── degree_information.php
+│   │   ├── degree_selection.php
+│   │   ├── ai_academic_companion.php
+│   │   ├── settings.php
+│   │   └── process_assessment.php
+│   │
+│   ├── 📁 auth/                        ← Authentication files
+│   │   ├── administrator_setup.php
+│   │   └── forgot_password.php
+│   │
+│   ├── 📁 assets/                      ← Static files
+│   │   ├── 📁 css/
+│   │   │   ├── index.css
+│   │   │   ├── login.css
+│   │   │   ├── register.css
+│   │   │   ├── admin_dashboard.css
+│   │   │   ├── admin_students.css
+│   │   │   ├── admin_assessments.css
+│   │   │   ├── admin_recommendation.css
+│   │   │   ├── admin_reports.css
+│   │   │   ├── ai_logs.css
+│   │   │   ├── admin_settings.css
+│   │   │   ├── students_dashboard.css
+│   │   │   ├── profile.css
+│   │   │   ├── ai_assessment.css
+│   │   │   ├── recommendation_results.css
+│   │   │   ├── degree_information.css
+│   │   │   ├── degree_selection.css
+│   │   │   ├── ai_academic_companion.css
+│   │   │   ├── settings.css
+│   │   │   └── administrator.css
+│   │   │
+│   │   ├── 📁 js/                      ← JavaScript files
+│   │   │   ├── admin.js
+│   │   │   ├── student.js
+│   │   │   ├── chat.js
+│   │   │   └── image-preview.js
+│   │   │
+│   │   ├── 📁 images/
+│   │   │   ├── bpclogo.png
+│   │   │   ├── admin.png
+│   │   │   ├── default-profile.png
+│   │   │   └── about.png
+│   │   │
+│   │   └── 📁 uploads/                 ← User-uploaded files
+│   │       ├── 📁 profiles/
+│   │       ├── 📁 learning_materials/
+│   │       └── 📁 reports/
+│
+├── 📁 src/                             ← Server-side logic (NOT web-accessible)
+│   ├── 📁 config/
+│   │   ├── database.php
+│   │   ├── constants.php
+│   │   └── helpers.php
+│   │
+│   ├── 📁 classes/                     ← PHP Classes (OOP)
+│   │   ├── Database.php
+│   │   ├── User.php
+│   │   ├── Student.php
+│   │   ├── Admin.php
+│   │   ├── Assessment.php
+│   │   ├── Recommendation.php
+│   │   ├── Degree.php
+│   │   └── AICompanion.php
+│   │
+│   ├── 📁 includes/                    ← Reusable components
+│   │   ├── auth_check.php
+│   │   ├── student_header.php
+│   │   ├── student_sidebar.php
+│   │   ├── admin_sidebar.php
+│   │   └── footer.php
+│   │
+│   └── 📁 api/                         ← API endpoints
+│       ├── search_students.php
+│       ├── filter_assessments.php
+│       └── chat_ai.php
+│
+├── 📁 database/                        ← Database files
+│   ├── 📁 migrations/                  ← Schema versions
+│   │   ├── 001_create_users.sql
+│   │   ├── 002_create_student_profiles.sql
+│   │   ├── 003_create_assessments.sql
+│   │   ├── 004_create_recommendations.sql
+│   │   ├── 005_create_curriculum.sql
+│   │   ├── 006_create_learning_materials.sql
+│   │   ├── 007_normalize_recommendation_tags.sql
+│   │   └── 008_add_assessment_versions.sql
+│   │
+│   ├── 📁 seeds/                       ← Sample data
+│   │   ├── users_seed.sql
+│   │   ├── degrees_seed.sql
+│   │   ├── assessment_questions_seed.sql
+│   │   └── recommendation_tags_seed.sql
+│   │
+│   └── 📁 diagrams/                    ← ER diagrams for documentation
+│       ├── er_diagram.png
+│       └── schema_v1.0.pdf
+│
+├── 📁 docs/                            ← Project documentation
+│   ├── README.md
+│   ├── CHANGELOG.md
+│   ├── 📁 user-manual/
+│   │   ├── student-guide.pdf
+│   │   └── admin-guide.pdf
+│   └── 📁 technical/
+│       ├── system-architecture.md
+│       ├── database-design.md
+│       └── api-documentation.md
+│
+├── .htaccess                           ← Apache config (URL rewriting)
+├── .gitignore                          ← Git ignore rules
+├── composer.json                       ← PHP dependencies (if any)
+└── README.md                           ← Project entry point

@@ -1,0 +1,353 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ===========================
+   DASHBOARD LAYOUT
+=========================== */
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+    width:280px;
+    background:linear-gradient(180deg,#1b5e20,#2e7d32,#43a047);
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:30px 20px;
+    position:fixed;
+    left:0;
+    top:0;
+    bottom:0;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.logo-icon{
+    width:60px;
+    height:60px;
+    background:#fff;
+    color:#2e7d32;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:26px;
+}
+
+.logo-text h2{
+    font-size:24px;
+}
+
+.logo-text p{
+    font-size:11px;
+    opacity:.85;
+}
+
+/* ===========================
+   MENU
+=========================== */
+
+.menu li{
+    margin-bottom:10px;
+}
+
+.menu li a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    border-radius:14px;
+    transition:.3s;
+    font-size:15px;
+    color:#fff;              /* White text */
+    text-decoration:none;    /* Remove underline */
+}
+
+.menu li a i{
+    width:22px;
+    text-align:center;
+    color:#f9fcf9;              /* White icon */
+}
+
+.menu li:hover a{
+    background:rgba(255,255,255,.18);
+}
+
+.menu li.active a{
+     background:#fff;
+    color:#2e7d32;
+    font-weight:600;
+}
+
+.logout{
+    margin-top:30px;
+}
+
+.logout a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    background:rgba(255,255,255,.15);
+    border-radius:12px;
+    transition:.3s;
+}
+
+.logout a:hover{
+    background:#fff;
+    color:#2e7d32;
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+
+.main-content{
+    flex:1;
+    margin-left:280px;
+    padding:35px;
+}
+
+.page-header{
+    margin-bottom:30px;
+}
+
+.page-header h1{
+    font-size:34px;
+    color:#1E7A34;
+}
+
+.page-header p{
+    color:#666;
+    margin-top:5px;
+}
+
+/* ===========================
+   PROFILE CARD
+=========================== */
+
+.profile-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.profile-card h2{
+    color:#1E7A34;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* ===========================
+   PROFILE IMAGE
+=========================== */
+
+.profile-image{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.profile-image img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #1E7A34;
+    margin-bottom:15px;
+    background:#eee;
+}
+
+.profile-image input[type="file"]{
+    width:250px;
+    padding:10px;
+    border:2px dashed #1E7A34;
+    border-radius:10px;
+    background:#f8fff8;
+    cursor:pointer;
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.profile-info{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    font-weight:600;
+    margin-bottom:8px;
+    color:#333;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+    padding:14px 16px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+    background:#fff;
+}
+
+.input-group textarea{
+    resize:vertical;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+    border-color:#1E7A34;
+    box-shadow:0 0 0 4px rgba(30,122,52,.15);
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.save-btn{
+    margin-top:30px;
+    text-align:right;
+}
+
+.save-btn button{
+    background:#1E7A34;
+    color:#fff;
+    border:none;
+    padding:14px 35px;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.save-btn button:hover{
+    background:#166528;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .sidebar{
+        width:230px;
+    }
+
+    .main-content{
+        margin-left:230px;
+    }
+
+    .profile-info,
+    .grid-2{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+
+    .dashboard{
+        flex-direction:column;
+    }
+
+    .main-content{
+        margin-left:0;
+        padding:20px;
+    }
+
+    .logo h2{
+        font-size:24px;
+    }
+
+    .page-header h1{
+        font-size:28px;
+    }
+
+    .profile-card{
+        padding:20px;
+    }
+
+    .profile-image img{
+        width:140px;
+        height:140px;
+    }
+
+    .save-btn{
+        text-align:center;
+    }
+
+    .save-btn button{
+        width:100%;
+    }
+
+}

@@ -1,0 +1,843 @@
+/* ==========================================
+   FUTUREPATH REGISTER PAGE
+   Bulacan Polytechnic College
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+a {
+    text-decoration: none;
+    
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ==========================================
+   LEFT PANEL (DESKTOP)
+========================================== */
+
+.left-panel {
+    width: 35%;
+    min-width: 380px;
+    max-width: 480px;
+    background: linear-gradient(160deg, #10C85A 0%, #059669 50%, #047857 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 35px;
+    height: 100vh;
+}
+
+/* Decorative circles */
+.left-panel::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 280px;
+    height: 280px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.left-panel::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    left: -80px;
+    width: 240px;
+    height: 240px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.left-content {
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    max-width: 340px;
+}
+
+/* ==========================================
+   LOGO - BIGGER SIZE
+========================================== */
+
+.logo {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin: 0 auto 25px;
+    display: block;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+  /*  padding: 25px; */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  /*  border: 3px solid rgba(255, 255, 255, 0.3); */
+    transition: transform 0.4s ease;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* .logo:hover {
+    transform: scale(1.05) rotate(5deg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+} */
+
+.left-content h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+}
+
+.left-content h2 {
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    opacity: 0.95;
+    letter-spacing: 0.3px;
+}
+
+.left-content p {
+    line-height: 1.6;
+    font-size: 12.5px;
+    margin: 0 auto 18px;
+    opacity: 0.92;
+}
+
+
+
+/* Wave at bottom */
+.wave {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+}
+
+.wave svg {
+    display: block;
+    width: 100%;
+    height: 110px;
+}
+
+/* ==========================================
+   RIGHT PANEL
+========================================== */
+
+.right-panel {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: 
+        linear-gradient(135deg, rgba(5, 150, 105, 0.85) 0%, rgba(16, 200, 90, 0.75) 100%),
+        url("bpc-building.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.05);
+    pointer-events: none;
+}
+
+/* ==========================================
+   REGISTER CARD
+========================================== */
+
+.register-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 680px;
+    max-height: calc(100vh - 40px);
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    padding: 25px 30px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    animation: fadeUp 0.5s ease;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.register-card::-webkit-scrollbar {
+    width: 6px;
+}
+
+.register-card::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.register-card::-webkit-scrollbar-thumb {
+    background: #10C85A;
+    border-radius: 10px;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.register-card h1 {
+    font-size: 24px;
+    color: #111;
+    margin-bottom: 4px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.register-card h1 i {
+    color: #10C85A;
+    font-size: 22px;
+}
+
+.register-card > p {
+    color: #666;
+    margin-bottom: 16px;
+    font-size: 12.5px;
+}
+
+/* ==========================================
+   FORM SECTIONS
+========================================== */
+
+.form-section {
+    margin: 14px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #f0fdf4;
+}
+
+.form-section h3 {
+    font-size: 11.5px;
+    color: #10C85A;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+}
+
+.form-section h3 i {
+    color: #10C85A;
+    font-size: 12px;
+}
+
+.form-section h3 small {
+    color: #9ca3af;
+    font-weight: 500;
+    text-transform: none;
+    font-size: 10px;
+    margin-left: auto;
+}
+
+/* ==========================================
+   FORM LABELS & INPUTS
+========================================== */
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: #333;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.form-section + label,
+.form-section + .form-row {
+    margin-top: 0;
+}
+
+.form-group label {
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13.5px;
+    font-family: inherit;
+    background: #fafafa;
+    color: #1a1a1a;
+    transition: all 0.3s ease;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #10C85A;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(16, 200, 90, 0.1);
+}
+
+input:hover:not(:focus),
+select:hover:not(:focus),
+textarea:hover:not(:focus) {
+    border-color: #d1d5db;
+}
+
+select {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2310C85A%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px top 50%;
+    background-size: 10px auto;
+    padding-right: 35px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 55px;
+    font-family: inherit;
+}
+
+/* ==========================================
+   FORM ROW
+========================================== */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================
+   PASSWORD BOX
+========================================== */
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 40px;
+}
+
+.password-box i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #9ca3af;
+    font-size: 13px;
+    transition: color 0.2s ease;
+    padding: 4px;
+    z-index: 2;
+}
+
+.password-box i:hover {
+    color: #10C85A;
+}
+
+/* ==========================================
+   PASSWORD STRENGTH
+========================================== */
+
+.password-strength {
+    margin: 4px 0 2px;
+}
+
+.strength-bar {
+    height: 3px;
+    background: #e5e7eb;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 2px;
+}
+
+.strength-fill {
+    height: 100%;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.strength-0 { background: #ef4444; width: 20%; }
+.strength-1 { background: #f97316; width: 40%; }
+.strength-2 { background: #eab308; width: 60%; }
+.strength-3 { background: #22c55e; width: 80%; }
+.strength-4 { background: #10C85A; width: 100%; }
+
+.strength-text {
+    font-size: 10px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* ==========================================
+   ALERTS
+========================================== */
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation: slideInDown 0.3s ease;
+}
+
+.alert-error {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.alert-success {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.alert i {
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+@keyframes slideInDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================
+   SUBMIT BUTTON
+========================================== */
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #10C85A 0%, #059669 100%);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    box-shadow: 0 4px 15px rgba(16, 200, 90, 0.3);
+    letter-spacing: 0.3px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button[type="submit"]:hover:not(:disabled) {
+    background: linear-gradient(135deg, #0DBB57 0%, #047857 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 200, 90, 0.4);
+}
+
+button[type="submit"]:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+button[type="submit"] i {
+    color: #fff;
+    font-size: 13px;
+}
+
+/* ==========================================
+   DIVIDER
+========================================== */
+
+.register-card hr {
+    margin: 16px 0 12px;
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e5e7eb, transparent);
+}
+
+/* ==========================================
+   LOGIN LINK
+========================================== */
+
+.login-link {
+    text-align: center;
+    color: #555;
+    font-size: 13px;
+}
+
+.login-link a {
+    text-decoration: none;
+    color: #0B57D0;
+    font-weight: 600;
+    margin-left: 4px;
+    transition: color 0.2s ease;
+}
+
+.login-link a:hover {
+    color: #10C85A;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #10C85A;
+    outline-offset: 2px;
+}
+
+.fa-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ==========================================
+   RESPONSIVE - TABLET (1024px)
+========================================== */
+
+@media (max-width: 1024px) {
+    .left-panel {
+        padding: 30px 25px;
+    }
+    
+    .logo {
+        width: 170px;
+        height: 170px;
+    }
+    
+    .left-content h1 {
+        font-size: 28px;
+    }
+    
+    .register-card {
+        max-width: 600px;
+        padding: 22px 25px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE - SMALL TABLET (900px)
+========================================== */
+
+@media (max-width: 900px) {
+    body {
+        height: auto;
+        overflow-y: auto;
+    }
+    
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .left-panel {
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 30px 20px 80px;
+    }
+    
+    .logo {
+        width: 150px;
+        height: 150px;
+        margin-bottom: 20px;
+    }
+    
+    .left-content h1 {
+        font-size: 28px;
+    }
+    
+    .left-content h2 {
+        font-size: 16px;
+    }
+    
+    .left-content p {
+        font-size: 14px;
+    }
+    
+    .wave svg {
+        height: 80px;
+    }
+    
+    .right-panel {
+        height: auto;
+        min-height: 100vh;
+        padding: 25px 20px;
+    }
+    
+    .register-card {
+        max-height: none;
+        padding: 30px 25px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE - MOBILE (600px)
+========================================== */
+
+@media (max-width: 600px) {
+    .left-panel {
+        padding: 25px 15px 70px;
+    }
+    
+    .logo {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 15px;
+        padding: 18px;
+    }
+    
+    .left-content h1 {
+        font-size: 24px;
+    }
+    
+    .left-content p {
+        display: none;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .register-card {
+        padding: 25px 18px;
+    }
+    
+    .register-card h1 {
+        font-size: 22px;
+    }
+}
+
+/* ==========================================
+   LANDSCAPE - SHORT SCREENS
+========================================== */
+
+@media (max-height: 700px) and (min-width: 901px) {
+    .left-panel {
+        padding: 20px 25px;
+    }
+    
+    .logo {
+        width: 130px;
+        height: 130px;
+        margin-bottom: 12px;
+        padding: 18px;
+    }
+    
+    .left-content h1 {
+        font-size: 24px;
+        margin-bottom: 3px;
+    }
+    
+    .left-content h2 {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .left-content p {
+        font-size: 11px;
+        margin-bottom: 10px;
+        line-height: 1.4;
+    }
+    
+    .info-box {
+        padding: 8px 10px;
+    }
+    
+    .info-box small {
+        font-size: 10px;
+    }
+    
+    .wave svg {
+        height: 60px;
+    }
+    
+    .register-card {
+        padding: 18px 25px;
+    }
+    
+    .register-card h1 {
+        font-size: 20px;
+    }
+    
+    .register-card > p {
+        margin-bottom: 10px;
+    }
+    
+    .form-section {
+        margin: 10px 0 6px;
+    }
+    
+    label {
+        margin-top: 6px;
+        margin-bottom: 3px;
+    }
+    
+    input, select, textarea {
+        padding: 8px 12px;
+        font-size: 12.5px;
+    }
+    
+    button[type="submit"] {
+        margin-top: 12px;
+        padding: 10px 16px;
+    }
+    
+    .register-card hr {
+        margin: 12px 0 10px;
+    }
+}
+
+@media (max-height: 600px) and (min-width: 901px) {
+    .left-content p {
+        display: none;
+    }
+    
+    .info-box {
+        display: none;
+    }
+}
+
+@media (max-height: 500px) and (min-width: 901px) {
+    .left-panel {
+        padding: 10px 15px;
+    }
+    
+    .logo {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 8px;
+        padding: 12px;
+    }
+    
+    .left-content h1 {
+        font-size: 18px;
+    }
+    
+    .left-content h2 {
+        font-size: 11px;
+    }
+    
+    .wave {
+        display: none;
+    }
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print {
+    .left-panel,
+    .wave,
+    .info-box,
+    .login-link {
+        display: none;
+    }
+    
+    body {
+        overflow: visible;
+        height: auto;
+    }
+    
+    .container {
+        height: auto;
+    }
+    
+    .right-panel {
+        background: white;
+        height: auto;
+    }
+    
+    .register-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        max-height: none;
+    }
+}

@@ -1,0 +1,667 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+    width:280px;
+    background:linear-gradient(180deg,#1b5e20,#2e7d32,#43a047);
+    color:#fff;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:30px 20px;
+
+    position:fixed;
+    left:0;
+    top:0;
+    bottom:0;
+}
+
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    /* SAME SPACING SA AI ASSESSMENT */
+    margin-bottom:75px;
+}
+
+.logo-icon{
+    width:60px;
+    height:60px;
+    min-width:60px;
+
+    background:#fff;
+    color:#2e7d32;
+
+    border-radius:15px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:26px;
+}
+
+.logo-text h2{
+    font-size:24px;
+    color:#fff;
+}
+
+.logo-text p{
+    font-size:11px;
+    opacity:.85;
+    color:#fff;
+}
+
+
+/* ===========================
+   MENU
+=========================== */
+
+.menu{
+    flex:1;
+}
+
+.menu li{
+    margin-bottom:10px;
+}
+
+.menu li a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+    font-size:15px;
+
+    color:#fff;
+}
+
+.menu li a i{
+    width:22px;
+    min-width:22px;
+
+    text-align:center;
+}
+
+.menu li a span{
+    line-height:1.4;
+}
+
+.menu li:hover a{
+    background:rgba(255,255,255,.18);
+}
+
+.menu li.active a{
+    background:#fff;
+    color:#2e7d32;
+    font-weight:600;
+}
+
+
+/* ===========================
+   LOGOUT
+=========================== */
+
+.logout{
+    margin-top:auto;
+}
+
+.logout a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:15px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:12px;
+
+    color:#fff;
+
+    transition:.3s;
+}
+
+.logout a:hover{
+    background:#fff;
+    color:#2e7d32;
+}
+
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+
+.main-content{
+    margin-left:280px;
+    width:calc(100% - 280px);
+    min-height:100vh;
+
+    padding:35px;
+}
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header{
+    background:linear-gradient(135deg,#2e7d32,#43a047);
+
+    color:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:25px;
+}
+
+.header h1{
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:15px;
+    line-height:1.7;
+    opacity:.9;
+    max-width:700px;
+}
+
+
+/* ===========================
+   ASSESSMENT BUTTON
+=========================== */
+
+.assessment-btn{
+    background:#fff;
+    color:#2e7d32;
+
+    padding:14px 20px;
+
+    border-radius:12px;
+
+    font-size:14px;
+    font-weight:600;
+
+    white-space:nowrap;
+
+    transition:.3s;
+}
+
+.assessment-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+
+/* ===========================
+   INTRO CARD
+=========================== */
+
+.intro-card{
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.intro-icon{
+    width:70px;
+    height:70px;
+    min-width:70px;
+
+    background:#e8f5e9;
+    color:#2e7d32;
+
+    border-radius:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:30px;
+}
+
+.intro-card h2{
+    color:#1b5e20;
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.intro-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* ===========================
+   DEGREE GRID
+=========================== */
+
+.degree-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-bottom:25px;
+}
+
+
+/* ===========================
+   DEGREE CARD
+=========================== */
+
+.degree-card{
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.degree-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.degree-card-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+
+/* ===========================
+   DEGREE ICON
+=========================== */
+
+.degree-icon{
+    width:62px;
+    height:62px;
+
+    border-radius:17px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:27px;
+}
+
+.degree-icon.technology{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.degree-icon.business{
+    background:#f1f8e9;
+    color:#558b2f;
+}
+
+.degree-icon.accounting{
+    background:#e0f2f1;
+    color:#00796b;
+}
+
+.degree-icon.customs{
+    background:#fff8e1;
+    color:#f57f17;
+}
+
+.degree-icon.education{
+    background:#e8eaf6;
+    color:#3949ab;
+}
+
+
+.degree-code{
+    background:#f1f8f2;
+    color:#2e7d32;
+
+    padding:7px 13px;
+
+    border-radius:20px;
+
+    font-size:12px;
+    font-weight:700;
+}
+
+
+/* ===========================
+   DEGREE CONTENT
+=========================== */
+
+.degree-card h2{
+    color:#1b5e20;
+
+    font-size:19px;
+
+    line-height:1.5;
+
+    margin-bottom:12px;
+}
+
+.degree-description{
+    color:#666;
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    margin-bottom:22px;
+}
+
+.degree-card h3{
+    color:#333;
+
+    font-size:14px;
+
+    margin-bottom:12px;
+}
+
+
+/* ===========================
+   DEGREE TAGS
+=========================== */
+
+.degree-tags{
+    display:flex;
+    flex-wrap:wrap;
+
+    gap:8px;
+
+    margin-bottom:25px;
+}
+
+.tag{
+    background:#e8f5e9;
+    color:#2e7d32;
+
+    padding:7px 11px;
+
+    border-radius:20px;
+
+    font-size:11px;
+    font-weight:500;
+}
+
+
+/* ===========================
+   SELECT DEGREE BUTTON
+=========================== */
+
+.degree-actions{
+    margin-top:auto;
+}
+
+.select-degree-btn{
+    width:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:8px;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#2e7d32;
+    color:#fff;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.select-degree-btn:hover{
+    background:#1b5e20;
+    transform:translateY(-2px);
+}
+
+
+/* ===========================
+   CTA SECTION
+=========================== */
+
+.cta-section{
+    background:linear-gradient(135deg,#2e7d32,#43a047);
+
+    color:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.cta-section h2{
+    font-size:24px;
+    margin-bottom:8px;
+}
+
+.cta-section p{
+    font-size:14px;
+    line-height:1.7;
+
+    max-width:650px;
+
+    opacity:.9;
+}
+
+.cta-btn{
+    background:#fff;
+    color:#2e7d32;
+
+    padding:14px 22px;
+
+    border-radius:12px;
+
+    font-size:14px;
+    font-weight:600;
+
+    white-space:nowrap;
+
+    transition:.3s;
+}
+
+.cta-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+    .degree-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+@media(max-width:992px){
+
+    .sidebar{
+        width:90px;
+        padding:30px 10px;
+    }
+
+    .logo{
+        justify-content:center;
+        margin-bottom:75px;
+    }
+
+    .logo-text,
+    .menu li a span,
+    .logout a span{
+        display:none;
+    }
+
+    .menu li a,
+    .logout a{
+        justify-content:center;
+    }
+
+    .main-content{
+        margin-left:90px;
+        width:calc(100% - 90px);
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .container{
+        display:block;
+    }
+
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+        padding:30px 20px;
+    }
+
+    .logo{
+        margin-bottom:30px;
+    }
+
+    .main-content{
+        margin-left:0;
+        width:100%;
+        padding:20px;
+    }
+
+    .header,
+    .intro-card,
+    .cta-section{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .assessment-btn,
+    .cta-btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .header h1{
+        font-size:26px;
+    }
+
+}
+
+
+@media(max-width:576px){
+
+    .main-content{
+        padding:15px;
+    }
+
+    .header,
+    .intro-card,
+    .degree-card,
+    .cta-section{
+        padding:22px;
+        border-radius:16px;
+    }
+
+    .degree-card h2{
+        font-size:17px;
+    }
+
+    .cta-section h2{
+        font-size:20px;
+    }
+
+}
